@@ -13,12 +13,23 @@ export default async function VerifyPage({searchParams,}:
 
     return (
         <main>
-                <hc-heading className={"content-center"}>Certificate ID: {id}</hc-heading>
-                {result ? (
-                    <hc-badge color="green">Verified</hc-badge>
-                ) : (
-                    <hc-badge color="red">ID invalid</hc-badge>
-                )}
+            <div className="ml-12 mt-12">
+                <hc-heading className={"content-center text-left"}>Certificate ID: {id}</hc-heading>
+
+                <div className="mt-2">
+                    {result ? (
+                        <div>
+                            <hc-badge color="green">
+                                Verified
+                            </hc-badge>
+                            <hc-icon className={"ml-1"} glyph={"badge-check"} size={"24"} style={{color: "var(--hc-green)"}}></hc-icon>
+                        </div>
+                    ) : (
+                        <hc-badge color="red">ID invalid</hc-badge>
+                    )}
+                </div>
+            </div>
+
         </main>
     )
 }

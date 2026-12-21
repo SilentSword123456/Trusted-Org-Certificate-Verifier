@@ -1,3 +1,8 @@
 allowBuilds:
   sharp: false
   unrs-resolver: false
+
+overrides:
+  "@hackclub/tokens": "2.0.0"
+  "@hackclub/components": "2.0.0"
+  "@hackclub/css-base": "2.0.0"
